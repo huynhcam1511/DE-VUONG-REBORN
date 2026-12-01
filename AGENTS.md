@@ -255,7 +255,7 @@ Khi người dùng nhắc đến **`@IT team`** (hoặc `IT team:`), hệ thốn
 - **Tuyệt đối KHÔNG bọc viền Pill xám hay viền hộp nổi quanh nút Profile/Cổng**: Nút Profile và Cổng làm việc trên Topbar sử dụng dạng tương tác tinh gọn (`bg-transparent hover:bg-slate-100 rounded-xl`), tuyệt đối không bọc khung viền xám hay ô Pill trắng nổi gây rối mắt.
 - **Chuyển đổi Cổng làm việc**: Cung cấp nút chọn nhanh 3 cổng: **Cổng Quản trị (Admin)** (`/admin/dashboard`), **Cổng Giảng viên** (`/teacher-pending`), **Cổng Học viên (Student)** (`/portal`).
 - **Popover Profile gọn gàng (Chống lặp Header)**: Khi nhấp vào Avatar, Popover Menu xổ xuống tuyệt đối không lặp lại khối Header (Avatar circle + Tên + Email) khi nút trên Topbar đã phơi bày thông tin này. Popover chỉ chứa lối tắt Chuyển nhanh Cổng và nút **Đăng xuất**.
-- **Không chèn thanh Search toàn cục vô nghĩa lên Topbar chung**: Thanh Topbar chung chỉ dành cho các tác vụ điều hướng hệ thống (Ghim sidebar, Chuyển cổng, Profile), không nhét ô `Tìm kiếm nhanh...` dư thừa.
+- **Thanh Tìm kiếm nhanh toàn hệ thống trên Topbar chung (`Ctrl+K`)**: Topbar chung giữ duy nhất ô Tìm kiếm nhanh toàn cục (`Tìm nhanh học viên, lớp học, doanh nghiệp, module...`) phục vụ tra cứu/nhảy nhanh giữa các phân hệ bên cạnh các tác vụ điều hướng hệ thống (Ghim sidebar, Chuyển cổng, Profile); tuyệt đối không đẩy bộ lọc hoặc nút thao tác riêng của từng module lên Topbar chung.
 
 ## 21. Chuẩn hóa Menu 3 chấm (Action Toolkit) & Thuật ngữ đối tượng (Action Popovers & Terminology)
 
